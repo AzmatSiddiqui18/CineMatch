@@ -22,9 +22,9 @@
 
 ## Screenshots
 
-| Discover | Movie details | Model analysis |
+| Current local build | Movie details | Model analysis |
 |---|---|---|
-| ![Home](./screenshots/homepage.png) | ![Movie details](./screenshots/movie_details.png) | ![Model analysis](./screenshots/model_analysis.png) |
+| ![Local homepage](./screenshots/homepage-local.png) | ![Movie details](./screenshots/movie_details.png) | ![Model analysis](./screenshots/model_analysis.png) |
 
 ## Recommendation pipeline
 
