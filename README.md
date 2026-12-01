@@ -5,6 +5,8 @@
 [![Live Demo](https://img.shields.io/badge/Production_Deployment-Open-7c3aed?style=for-the-badge&logo=vercel)](https://cine-match-olive.vercel.app)
 
 </div>
+> **Access note:** this production deployment currently uses Vercel team SSO protection. Visitors outside the team may be asked to sign in.
+
 
 <div align="center">
 
