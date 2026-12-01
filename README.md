@@ -2,7 +2,7 @@
 
 <img src="./assets/cinematch-banner.svg" alt="CineMatch project banner" width="100%"/>
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Open-7c3aed?style=for-the-badge&logo=vercel)](https://cine-match-olive.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Production_Deployment-Open-7c3aed?style=for-the-badge&logo=vercel)](https://cine-match-olive.vercel.app)
 
 </div>
 
